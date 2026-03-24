@@ -1,0 +1,67 @@
+achievements:
+
+  type: pandas.CSVDataset
+
+  filepath: data/01_raw/achievements.csv
+
+  load_args:
+
+    sep: ","
+
+    encoding: "utf-8"
+
+
+
+games:
+
+  type: pandas.CSVDataset
+
+  filepath: data/01_raw/games.csv
+
+  load_args:
+
+    sep: ","
+
+    encoding: "utf-8"
+
+
+
+players:
+
+  type: pandas.CSVDataset
+
+  filepath: data/01_raw/players.csv
+
+  load_args:
+
+    sep: ","
+
+    encoding: "utf-8"
+
+
+
+prices:
+
+  type: pandas.CSVDataset
+
+  filepath: data/01_raw/prices.csv
+
+  load_args:
+
+    sep: ","
+
+    encoding: "utf-8"
+
+
+
+purchased_games:
+
+  type: pandas.CSVDataset
+
+  filepath: data/01_raw/purchased_games.csv
+
+  load_args:
+
+    sep: ","
+
+    encoding: "utf-8"
